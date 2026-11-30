@@ -127,7 +127,7 @@ I'm always open to learning, exchanging ideas, and connecting with professionals
 <a href="https://www.linkedin.com/in/victoriakemelly/">
   <img src="https://img.shields.io/badge/LinkedIn-800021?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/itsvictoriakemelly">
+<a href="https://github.com/victoria-kemelly">
   <img src="https://img.shields.io/badge/GitHub-981144?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
