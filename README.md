@@ -20,9 +20,16 @@
 
 ## 01 / Sobre mim
 
+<img align="right" width="260" src="assets/ilustracao.svg" alt="Ilustração de uma mulher programando com uma caneca de café"/>
+<br>
+<br>
+<br>
+
 Oi, eu sou a **Victoria Kemelly**! Passei cinco anos em operações de TI acompanhando indicadores de atendimento e melhorando processos. Hoje transformo essa vivência em projetos de dados com **SQL, Power BI e Python**, sempre partindo de uma pergunta de negócio.
 
 **O que eu busco:** vagas de Analista de Dados, BI e Negócios (remoto ou híbrido em Pernambuco).
+
+<br clear="right"/>
 
 ---
 
@@ -63,9 +70,8 @@ Oi, eu sou a **Victoria Kemelly**! Passei cinco anos em operações de TI acompa
 
 ![Git](https://img.shields.io/badge/Git-800021?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-981144?style=for-the-badge&logo=github&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP-C62365?style=for-the-badge&logo=sap&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-E36686?style=for-the-badge&logo=azuredevops&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-800021?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-C62365?style=for-the-badge&logo=azuredevops&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-E36686?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
 
 </div>
 
