@@ -1,126 +1,114 @@
-
-<!-- GitHub Profile | Victoria Kemelly -->
+<!-- Perfil do GitHub | Victoria Kemelly -->
 
 <div align="center">
 
-<img width="100%" alt="Victoria Kemelly" src="https://capsule-render.vercel.app/api?type=waving&color=0:800021,25:981144,55:C62365,80:E36686,100:FFB9B4&height=200&section=header&text=Victoria%20Kemelly&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE&descSize=14&descAlignY=57" />
+<img width="100%" alt="Victoria Kemelly" src="https://capsule-render.vercel.app/api?type=waving&color=0:800021,25:981144,55:C62365,80:E36686,100:FFB9B4&height=200&section=header&text=Victoria%20Kemelly&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=AN%C3%81LISE%20DE%20DADOS%20%7C%20BUSINESS%20INTELLIGENCE&descSize=14&descAlignY=57" />
 
-# Welcome to My Repository
+### Análise de Dados • Business Intelligence • Melhoria de Processos
 
-### Data Analytics • Business Intelligence • Process Improvement
-
-*Transforming data into insights and insights into meaningful business decisions.*
+*Transformando dados em informação, e informação em decisões de negócio.*
 
 <br>
 
-![Data Analytics](https://img.shields.io/badge/DATA%20ANALYTICS-800021?style=for-the-badge&logoColor=white)
+![Análise de Dados](https://img.shields.io/badge/AN%C3%81LISE%20DE%20DADOS-800021?style=for-the-badge&logoColor=white)
 ![Business Intelligence](https://img.shields.io/badge/BUSINESS%20INTELLIGENCE-981144?style=for-the-badge&logoColor=white)
-![Process Improvement](https://img.shields.io/badge/PROCESS%20IMPROVEMENT-C62365?style=for-the-badge&logoColor=white)
+![Melhoria de Processos](https://img.shields.io/badge/MELHORIA%20DE%20PROCESSOS-C62365?style=for-the-badge&logoColor=white)
 
 </div>
 
 ---
 
-## 01 / About Me
+## 01 / Sobre mim
 
-Hi, I'm **Victoria Kemelly**, a Business Administration student and data-focused professional based in Brazil.
+Oi, eu sou a **Victoria Kemelly**! Passei cinco anos em operações de TI acompanhando indicadores de atendimento e melhorando processos. Hoje transformo essa vivência em projetos de dados com **SQL, Power BI e Python**, sempre partindo de uma pergunta de negócio.
 
-I have approximately **five years of professional experience**, combining an internship and a full-time role in IT operations, business processes, performance analysis, and reporting.
-
-My experience includes developing dashboards, monitoring operational KPIs, improving workflows, and supporting business decisions through data.
-
-I'm currently strengthening my technical knowledge in **SQL, Power BI, and Python**, while exploring Data Engineering as a future career direction.
-
-**My professional interests:**
-
-- Data Analytics & Business Intelligence
-- Data Visualization & Storytelling
-- Business Performance & KPIs
-- Process Improvement & Automation
-- Data Engineering Fundamentals
+**O que eu busco:** vagas de Analista de Dados, BI e Negócios (remoto ou híbrido em Pernambuco).
 
 ---
 
-## 02 / Tech Stack
+## 02 / Projetos em destaque
+
+| Projeto | Pergunta de negócio | Tecnologias | Status |
+|:---|:---|:---|:---|
+| [**Service Desk Analytics**](https://github.com/victoria-kemelly/service-desk-analytics) | Onde está o gargalo do atendimento e o que fazer para cumprir o SLA? | Python · PostgreSQL · Power BI (DAX) | ✅ Publicado (novas páginas em construção) |
+| **Spend Analysis** | Quais fornecedores e categorias concentram os gastos? | SQL · Power BI · Excel | 🔜 Próximo |
+| **Análise de Processos** | Como redesenhar um processo (BPMN atual e futuro)? | BPMN · Requisitos · Power BI | 🔜 Planejado |
+| **E-commerce no Nordeste** | Atrasos na entrega derrubam a nota de avaliação? | SQL · Python | 🔜 Planejado |
+
+**Destaque: Service Desk Analytics.** Analisei cerca de 13 mil chamados e descobri que **2 das 10 categorias concentram 57% dos atrasos** e que **os chamados abertos na sexta à tarde respondem por 33% dos estouros de SLA**. O projeto passa por tratamento de dados em Python, modelo estrela no PostgreSQL, consultas SQL com CTEs e window functions e um painel executivo no Power BI.
+
+> Todos os projetos usam dados públicos ou fictícios, para proteger informações confidenciais.
+
+---
+
+## 03 / Ferramentas
 
 <div align="center">
 
-### Analytics & Visualization
+### Análise e visualização
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-800021?style=for-the-badge&logo=powerbi&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-981144?style=for-the-badge&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-981144?style=for-the-badge&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power%20Query-C62365?style=for-the-badge&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-E36686?style=for-the-badge&logoColor=white)
 
-### Databases & Programming
+### Bancos de dados e programação
 
 ![SQL](https://img.shields.io/badge/SQL-800021?style=for-the-badge&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-981144?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python%20%7C%20Learning-C62365?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-981144?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-C62365?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python%20(pandas)-E36686?style=for-the-badge&logo=python&logoColor=white)
 
-### Tools & Collaboration
+### Ferramentas e colaboração
 
 ![Git](https://img.shields.io/badge/Git-800021?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-981144?style=for-the-badge&logo=github&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-C62365?style=for-the-badge&logo=azuredevops&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-E36686?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-C62365?style=for-the-badge&logo=sap&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-E36686?style=for-the-badge&logo=azuredevops&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-800021?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
 
 </div>
 
 ---
 
-## 03 / Professional Experience
+## 04 / Experiência profissional
 
-My professional background combines technical analysis, business operations, and continuous improvement.
+**Grupo Moura · Tecnologia da Informação** · 2021–2026
+*Jovem Aprendiz → Estagiária de Governança de TI → Assistente de Gestão*
 
-| Area | Experience |
-|:---|:---|
-| **Business Intelligence** | Development of dashboards and operational reports |
-| **Performance Analytics** | Monitoring SLA, CSAT, ticket aging and service metrics |
-| **Process Improvement** | Workflow mapping, documentation and optimization |
-| **Automation** | Auditing workflow improvements reducing approximately 24 hours of manual work per month |
-| **Business Operations** | Budget monitoring, cost analysis and operational reporting |
-
-> Portfolio projects use public or synthetic datasets to protect confidential business information.
+- 🤖 **Chat com IA para a liderança:** fui **consultora técnica de dados** em um chat com inteligência artificial, pedido pela diretoria e pela gerência estratégica de TI para centralizar os dados do departamento. **Defini quais dados entrariam** conforme a necessidade do negócio, **organizei as bases** e **testei as respostas**. Entregamos os módulos de **orçamento** (com histórico de vários anos) e de **chamados**: a liderança passou a consultar os dados direto, **sem depender da equipe operacional**, e a decidir mais rápido.
+- 🎮 **Sistema de gamificação (Product Owner):** liderei, como **PO e stakeholder do negócio**, a criação de um sistema interno de gamificação para engajar **140 colaboradores** do departamento de TI. Ele **substituiu uma plataforma terceirizada e o controle em planilhas**, **eliminando cerca de R$ 50 mil por ano em licenças**, e foi registrado como kaizen. Defini as regras do jogo: corridas por coordenação e de lideranças, com pontos a partir de **indicadores operacionais**, de **pessoas** (reconhecimento, referência técnica, sucesso do cliente) e de **melhoria contínua**. O sistema foi **100% entregue**, com banco de dados próprio e **integração via APIs**, deixando a pontuação **automática, justa e sem interferência manual**.
+- 🔄 **Melhoria contínua:** conduzi **projetos de melhoria** no **pilar de clientes do WCM** (*World Class Manufacturing*), mapeando e otimizando fluxos de atendimento.
+- ⚙️ **Automação da auditoria de chamados:** a auditoria de qualidade dos atendimentos era manual e feita só por **amostragem**, porque o departamento tinha **mais de 5.000 chamados**; eu levava de 16 a 24 horas por mês nela. Junto com uma desenvolvedora, automatizamos a coleta: a primeira versão, em **Power Automate**, gerava erros e duplicidades com o volume, então **migramos para Python**, alimentando uma lista no SharePoint ligada a um **painel de auditoria em Power BI**. Resultado: **100% dos chamados auditados** (e não mais uma amostra), anomalias identificadas pelos logs da API e **o trabalho manual eliminado**.
+- 💼 **Dashboard de orçamento de projetos de TI (kaizen):** o acompanhamento de projetos de 3 a 4 anos, com **mais de 20 fornecedores**, era feito em Excel, com gráficos montados à mão todo mês. **Reestruturei a base** com histórico e boas práticas de organização de dados e criei um **painel em Power BI** com orçado × realizado, valores pagos e a pagar, próximas despesas e previsão de custos, para a diretoria, os líderes de projeto e a equipe de orçamento. O painel passou a apoiar as **reuniões mensais de prestação de contas** com a área de negócio parceira e a análise de despesas extras, permitindo **decisões autônomas e mais rápidas**. A liderança **adotou o layout como padrão para todos os dashboards de orçamento** da área.
+- 📢 **Comunicação de resultados:** montei e apresentei o board da área para novos colaboradores e outras equipes.
+- 🎧 **Atendimento orientado por indicadores:** atendi de **40 a 60 solicitações por dia** de áreas e empresas do grupo, acompanhando **tempo de resposta, resolução no primeiro contato e satisfação**.
+- 💰 **Gestão de custos:** controlei pedidos, pagamentos e **custos de projetos de TI no SAP**.
 
 ---
 
-## 04 / Featured Projects
+## 05 / Estudando agora
 
 <div align="center">
 
-*Exploring business challenges through data-driven solutions.*
+![SQL](https://img.shields.io/badge/SQL%20AVAN%C3%87ADO-800021?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON%20PARA%20DADOS-981144?style=flat-square&logoColor=white)
+![ETL](https://img.shields.io/badge/FUNDAMENTOS%20DE%20ETL-C62365?style=flat-square&logoColor=white)
+![Modelagem](https://img.shields.io/badge/MODELAGEM%20DE%20DADOS-E36686?style=flat-square&logoColor=white)
 
 </div>
 
-| Project | Technologies | Status |
-|:---|:---|:---|
-| **Service Desk Performance Analysis** | SQL · Power BI | Planned |
-| **Business Performance Dashboard** | Power BI · Power Query | Planned |
-| **Customer Behavior Analysis** | SQL · Python | Planned |
-| **Data Pipeline Fundamentals** | Python · SQL · ETL | Future |
+🎓 Bacharelado em Administração (Cruzeiro do Sul, 2020–2027) · Início de Análise e Desenvolvimento de Sistemas em 2027
 
-> My portfolio is currently under development. Projects will be published with documented methodologies, visualizations, and actionable insights.
+🌎 Português (nativo) · Inglês (B1) · Espanhol (B1)
 
 ---
 
-## 05 / Currently Learning
+## 06 / Vamos conversar
 
 <div align="center">
 
-![SQL](https://img.shields.io/badge/SQL%20FOR%20ANALYTICS-800021?style=flat-square&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON%20FOR%20DATA-981144?style=flat-square&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL%20FUNDAMENTALS-C62365?style=flat-square&logoColor=white)
-![Modeling](https://img.shields.io/badge/DATA%20MODELING-E36686?style=flat-square&logoColor=white)
-
-</div>
-
----
-
-## 06 / Connect With Me
-
-<div align="center">
-
-I'm always open to learning, exchanging ideas, and connecting with professionals in data and technology.
+Estou sempre aberta a aprender, trocar ideias e me conectar com profissionais de dados e tecnologia.
 
 <br>
 
@@ -131,12 +119,29 @@ I'm always open to learning, exchanging ideas, and connecting with professionals
   <img src="https://img.shields.io/badge/GitHub-981144?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
+</div>
+
+---
+
+<details>
+<summary><b>🇺🇸 English summary</b></summary>
+
 <br>
 
-### Data. Strategy. Continuous Growth.
+Hi, I'm **Victoria Kemelly**! I spent five years in IT operations tracking service KPIs and improving processes. Now I turn that experience into data projects with **SQL, Power BI and Python**. My main project, [**Service Desk Analytics**](https://github.com/victoria-kemelly/service-desk-analytics), analyzes about 13,000 tickets and shows that 2 of 10 categories caused 57% of SLA breaches. It includes data cleaning in Python, a star schema in PostgreSQL, SQL with CTEs and window functions, and an executive Power BI dashboard.
 
-*Driven by curiosity, guided by data.*
+**Looking for:** Data Analyst, BI Analyst and Business Analyst roles.
 
-<img width="100%" alt="Decorative footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB9B4,25:E36686,55:C62365,80:981144,100:800021&height=120&section=footer" />
+</details>
+
+<div align="center">
+
+<br>
+
+### Dados. Estratégia. Crescimento contínuo.
+
+*Movida pela curiosidade, guiada por dados.*
+
+<img width="100%" alt="Rodapé decorativo" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB9B4,25:E36686,55:C62365,80:981144,100:800021&height=120&section=footer" />
 
 </div>
